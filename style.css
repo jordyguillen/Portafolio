@@ -1,0 +1,110 @@
+:root {
+  --fondo: #000000;
+  --superficie: #120c1d;
+  --linea: #2d2047;
+  --morado: #8b3dff;
+  --lila: #c9a8ff;
+  --texto: #f1eaff;
+  --apagado: #a99cc4;
+  --titulos: "Unbounded", "Arial Black", Arial, sans-serif;
+  --cuerpo: "Figtree", "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--cuerpo);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--lila); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Menú */
+.menu {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 0.8rem 5vw;
+  background: var(--fondo);
+  border-bottom: 1px solid var(--linea);
+}
+.menu .marca { font-family: var(--titulos); font-weight: 700; text-decoration: none; color: var(--lila); }
+.menu ul { display: flex; gap: 1.4rem; list-style: none; overflow-x: auto; }
+.menu ul a { text-decoration: none; color: var(--apagado); padding: 0.3rem 0; white-space: nowrap; }
+.menu ul a:hover { color: var(--texto); border-bottom: 2px solid var(--morado); }
+
+section { padding: 5rem 5vw; max-width: 1100px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--titulos); line-height: 1.2; }
+h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); margin-bottom: 1.6rem; }
+p { max-width: 62ch; }
+
+/* Inicio */
+.inicio {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center;
+  min-height: 80vh;
+}
+.inicio h1 { font-size: clamp(2rem, 6vw, 3.6rem); font-weight: 800; margin-bottom: 1rem; }
+.inicio .datos { color: var(--lila); font-weight: 600; margin-bottom: 0.2rem; }
+.inicio .intro { color: var(--apagado); margin: 1.2rem 0 2rem; }
+.botones { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+.btn {
+  display: inline-block; padding: 0.75rem 1.5rem; border-radius: 4px;
+  font-weight: 700; text-decoration: none;
+  background: var(--morado); color: #fff; border: 2px solid var(--morado);
+  transition: background 0.2s, color 0.2s;
+}
+.btn:hover { background: var(--lila); border-color: var(--lila); color: #000; }
+.btn.hueco { background: transparent; color: var(--lila); border-color: var(--lila); }
+.btn.hueco:hover { background: var(--lila); color: #000; }
+
+/* Foto en forma de escudo */
+.escudo {
+  position: relative; width: min(100%, 320px); aspect-ratio: 4 / 5; margin: 0 auto;
+  clip-path: polygon(50% 0, 100% 12%, 100% 58%, 50% 100%, 0 58%, 0 12%);
+  background: linear-gradient(160deg, var(--morado), #2a0e57);
+  display: grid; place-items: center;
+}
+.escudo .iniciales { font-family: var(--titulos); font-size: 4rem; font-weight: 800; color: #fff; opacity: 0.85; }
+.escudo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Sobre mí */
+.sobre p + p { margin-top: 1rem; }
+
+/* Habilidades */
+.habilidades dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.habilidades div { border-left: 4px solid var(--morado); background: var(--superficie); padding: 1rem 1.2rem; }
+.habilidades dt { font-weight: 700; }
+.habilidades dd { color: var(--apagado); font-size: 0.97rem; }
+
+/* Proyectos */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.4rem; }
+.tarjeta {
+  display: flex; flex-direction: column; gap: 0.8rem;
+  background: var(--superficie); border: 1px solid var(--linea); padding: 1.5rem;
+}
+.tarjeta h3 { font-size: 1.1rem; }
+.tarjeta p { color: var(--apagado); font-size: 0.98rem; flex: 1; }
+.tarjeta .etiqueta { color: var(--lila); font-size: 0.9rem; font-weight: 600; }
+.tarjeta .btn { align-self: flex-start; }
+.tarjeta.destacada { border-color: var(--morado); }
+
+/* Contacto */
+.contacto p { margin-bottom: 1.5rem; }
+.contacto .correo { font-size: 1.1rem; }
+
+footer { text-align: center; padding: 2rem 5vw; color: var(--apagado); border-top: 1px solid var(--linea); font-size: 0.95rem; }
+
+/* Tabletas y celulares */
+@media (max-width: 800px) {
+  .inicio { grid-template-columns: 1fr; min-height: auto; padding-top: 3rem; }
+  .escudo { order: -1; width: 220px; }
+  section { padding: 3.5rem 5vw; }
+}
+@media (max-width: 520px) {
+  .menu { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+  .menu ul { gap: 1rem; width: 100%; }
+  .btn { width: 100%; text-align: center; }
+}

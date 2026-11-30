@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jordy Guillén | Portafolio</title>
+  <meta name="description" content="Portafolio de Jordy Esteban Guillén Suárez, estudiante de Ingeniería en Sistemas y Computación.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="menu">
+    <a class="marca" href="#inicio">JG</a>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Mis proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="inicio">
+      <div>
+        <p class="datos">Matrícula 25-EISN-2-027</p>
+        <h1>Jordy Esteban Guillén Suárez</h1>
+        <p class="datos">Ingeniería en Sistemas y Computación · Universidad O&amp;M</p>
+        <p class="intro">Estudio ingeniería en sistemas con enfoque en ciberseguridad. Quiero ayudar a que navegar por internet sea más seguro.</p>
+        <div class="botones">
+          <a class="btn" href="#proyectos">Ver mis proyectos</a>
+          <a class="btn hueco" href="#contacto">Contactarme</a>
+        </div>
+      </div>
+
+      <!-- FOTO: guarda tu foto como images/foto.jpg. Mientras no exista, se muestran las iniciales. -->
+      <figure class="escudo">
+        <span class="iniciales" aria-hidden="true">JG</span>
+        <img src="images/foto.jpg" alt="Foto de Jordy Guillén" onerror="this.remove()">
+      </figure>
+    </section>
+
+    <section id="sobre-mi" class="sobre">
+      <h2>Sobre mí</h2>
+      <p>Soy estudiante de Ingeniería en Sistemas y Computación en la Universidad O&amp;M. Mi área de interés es la ciberseguridad, y en esta carrera quiero aprender cómo se protegen los sistemas y las personas en internet.</p>
+      <p>Mi meta es llegar a ser arquitecto de seguridad, ser de los mejores en mi campo y mejorar cada día para crear una navegación web más segura.</p>
+    </section>
+
+    <section id="habilidades" class="habilidades">
+      <h2>Habilidades</h2>
+      <dl>
+        <div><dt>Ciberseguridad</dt><dd>Conocimientos básicos</dd></div>
+        <div><dt>JavaScript</dt><dd>Conocimientos básicos</dd></div>
+        <div><dt>Bases de datos</dt><dd>Experiencia creando bases de datos</dd></div>
+        <div><dt>Office</dt><dd>Uso de herramientas ofimáticas</dd></div>
+        <div><dt>Inglés</dt><dd>Nivel básico</dd></div>
+      </dl>
+    </section>
+
+    <section id="proyectos">
+      <h2>Mis proyectos</h2>
+      <div class="rejilla">
+
+        <article class="tarjeta destacada">
+          <span class="etiqueta">Examen parcial</span>
+          <h3>Escudo Digital</h3>
+          <p>Blog sobre ciberseguridad creado en Google Sites para el examen parcial.</p>
+          <a class="btn" href="https://sites.google.com/view/escudo-digital-beginner/p%C3%A1gina-principal" target="_blank" rel="noopener">Ver blog</a>
+        </article>
+
+        <article class="tarjeta">
+          <span class="etiqueta">Trabajo universitario</span>
+          <h3>Número Secreto</h3>
+          <p>Juego para adivinar un número del 1 al 10 en tres intentos.</p>
+          <!-- Cuando el juego esté listo, cambia "#proyectos" por el enlace a su página -->
+          <a class="btn" href="#proyectos">Jugar</a>
+        </article>
+
+        <article class="tarjeta">
+          <span class="etiqueta">Trabajo universitario</span>
+          <h3>Base de datos de tienda de ropa</h3>
+          <p>Base de datos en Microsoft Access para una tienda de ropa streetwear y deportiva.</p>
+        </article>
+
+        <article class="tarjeta">
+          <span class="etiqueta">Trabajo en equipo</span>
+          <h3>Caso de estudio Nexora</h3>
+          <p>Proyecto de Gestión Empresarial sobre Nexora Digital Solutions, SRL, presentado en exposición oral.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h2>Contacto</h2>
+      <p>¿Quieres hablar conmigo? Escríbeme por correo.</p>
+      <p class="correo"><a href="mailto:jordyguillen22@gmail.com">jordyguillen22@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Jordy Esteban Guillén Suárez · Universidad O&amp;M</p>
+  </footer>
+
+</body>
+</html>
